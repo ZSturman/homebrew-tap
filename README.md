@@ -4,6 +4,7 @@ Free, open-source software by [Zachary Sturman](https://zacharysturman.com). All
 Developer ID–signed, Apple-notarized builds downloaded from the matching project's GitHub Releases.
 
 ```sh
+brew trust --tap zsturman/tap        # Homebrew 7+ asks you to trust third-party taps once
 brew install --cask zsturman/tap/mac-pulse
 ```
 
